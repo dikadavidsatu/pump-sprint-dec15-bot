@@ -1,0 +1,1 @@
+{"description":"Deterministic selective-momentum paper-trading bot for the make.fun pumpfun-replay 6H sprint","engines":{"node":">=22.18"},"license":"MIT","name":"pump-sprint-dec15-bot","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
